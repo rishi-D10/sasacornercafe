@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SASA Corner | Cafe Shop in Vriddhachalam</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <!-- Logo -->
+        <a href="#home" class="logo">
+            <img src="SASA Corner Café Emblem (1).png" alt="SASA Corner Logo">
+
+            <div class="logo-text">
+                <h2>SASA Corner</h2>
+                <p>JUICES • TEA • COFFEE • PIZZA • BURGERS</p>
+            </div>
+        </a>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li>
+                <a href="#contact" class="nav-btn">Contact Us</a>
+            </li>
+        </ul>
+
+        <!-- Mobile Menu -->
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </nav>
+
+    <script src="script.js"></script>
+    
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-content">
+
+        <p class="hero-tag">WELCOME TO SASA CORNER</p>
+
+        <h1>
+            Cafe Shop in
+            <span>Vriddhachalam</span>
+        </h1>
+
+        <h2>Discover SASA Corner</h2>
+
+        <p class="hero-description">
+            Looking for a good cafe shop in Vriddhachalam?
+            SASA Corner brings together delicious food and
+            refreshing drinks for your everyday cravings.
+        </p>
+
+        <ul class="hero-list">
+            <li>Fresh and refreshing juices</li>
+            <li>Hot tea and delicious coffee</li>
+            <li>Tasty pizza and burgers</li>
+            <li>A great place to enjoy your favourite treats</li>
+        </ul>
+
+        <a href="#menu" class="hero-btn">Explore Our Menu</a>
+
+    </div>
+
+
+    <!-- RIGHT ENQUIRY FORM -->
+    <div class="hero-form">
+
+        <h2>Get in Touch</h2>
+
+        <p>Have a question? Send us your enquiry.</p>
+
+        <form id="enquiryForm">
+
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                    placeholder="Write your enquiry here"
+                    rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Submit Enquiry
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+</body>
+</html>
